@@ -1,0 +1,6 @@
+data/
+outputs/
+artifacts/
+experiments/*.csv
+__pycache__/
+*.pyc
